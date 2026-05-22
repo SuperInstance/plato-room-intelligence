@@ -5,12 +5,16 @@ Summary: Multi-head room intelligence model with provenance tracking
 License: MIT
 Requires-Python: >=3.9
 Description-Content-Type: text/markdown
+License-File: LICENSE
 Requires-Dist: torch>=2.0
 Requires-Dist: numpy>=1.24
 Provides-Extra: dev
 Requires-Dist: pytest>=7.0; extra == "dev"
+Dynamic: license-file
 
 # plato-room-intelligence
+
+![CI](https://github.com/SuperInstance/plato-room-intelligence/actions/workflows/ci.yml/badge.svg)
 
 **Multi-head room intelligence model with provenance tracking — one model, five tasks, and every weight is traceable back to which room trained it.**
 
